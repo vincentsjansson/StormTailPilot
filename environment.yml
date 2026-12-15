@@ -1,13 +1,13 @@
-name: stormtail          
+name: stormtail
 channels:
-  - conda-forge          # open source?
-  - nodefaults           # Gör så att Conda forge inte används --> ingen licens behövs
+  - conda-forge
+  - nodefaults   # never fall back to Anaconda's defaults channel
 dependencies:
-  - python=3.12    
-  - numpy                # Ligger under scipy, men lika bra, kan inte biblioteket men testar. 
-  - scipy                # optimering, genpareto 
-  - pandas               #  SMHI:s CSV, 
+  - python=3.12
+  - numpy
+  - scipy        # optimisation and scipy.stats.genpareto
+  - pandas       # reading the SMHI csv files
   - matplotlib
-  - requests             # hämta från SMHI:s API
+  - requests
   - jupyter
   - pytest
